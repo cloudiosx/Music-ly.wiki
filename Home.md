@@ -1,1 +1,1 @@
-Welcome to the tiktok-clone wiki!
+Welcome to the Music.ly wiki!
