@@ -18,7 +18,7 @@
 ## Search Videos
 ![Search Videos](https://res.cloudinary.com/dbtsjperv/image/upload/v1639572632/Music.ly/Not%20logged%20in/Screen_Shot_2021-12-15_at_7.50.05_AM_ha8idb.png)
 
-## Individual Video
+## Video Post
 ![Individual Video](https://res.cloudinary.com/dbtsjperv/image/upload/v1639572632/Music.ly/Not%20logged%20in/Screen_Shot_2021-12-15_at_7.50.14_AM_v1qmy6.png)
 
 # User Authentication
@@ -58,7 +58,7 @@
 ## Search Videos
 ![Search Videos](https://res.cloudinary.com/dbtsjperv/image/upload/v1639573142/Music.ly/Logged%20in/Screen_Shot_2021-12-15_at_7.58.44_AM_i7ifd6.png)
 
-## Individual Video
+## Video Post
 ![Individual Video](https://res.cloudinary.com/dbtsjperv/image/upload/v1639573142/Music.ly/Logged%20in/Screen_Shot_2021-12-15_at_7.58.50_AM_nrelr1.png)
 
 ## Upload
