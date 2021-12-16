@@ -40,7 +40,6 @@ updated_at  | datetime | not null
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
-videoId  | integer | not null, foreign key
 hashTag  | string | nullable
 created_at  | datetime | not null
 updated_at  | datetime | not null
