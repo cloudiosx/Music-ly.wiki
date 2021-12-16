@@ -62,4 +62,4 @@
 ![Individual Video](https://res.cloudinary.com/dbtsjperv/image/upload/v1639573142/Music.ly/Logged%20in/Screen_Shot_2021-12-15_at_7.58.50_AM_nrelr1.png)
 
 ## Upload
-![https://res.cloudinary.com/dbtsjperv/image/upload/v1639626406/Music.ly/Logged%20in/Screen_Shot_2021-12-15_at_10.45.06_PM_nzixhh.png](Upload)
+![Upload](https://res.cloudinary.com/dbtsjperv/image/upload/v1639626406/Music.ly/Logged%20in/Screen_Shot_2021-12-15_at_10.45.06_PM_nzixhh.png)
