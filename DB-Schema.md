@@ -12,7 +12,7 @@ emailAddress  | varchar | not null, indexed, unique
 hashedPassword  | varchar | not null
 photoUrl  | varchar | not null
 s3Name  | varchar | not null
-verified  | boolean | not null
+verified  | boolean | not null, default=False
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * A User hasMany Videos
@@ -28,9 +28,9 @@ userId  | integer | not null, foreign key
 videoURL  | string | not null
 s3Name | string | not null
 videoType | string | not null
-topic | string | not null
-music | string | not null
-caption  | string | not null
+topic | string | nullable
+music | string | nullable
+caption  | string | nullable
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * `userId` references `users` table
@@ -41,7 +41,7 @@ Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
 videoId  | integer | not null, foreign key
-hashTag  | string | not null
+hashTag  | string | nullable
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * `videoId` references `videos` table
@@ -65,8 +65,8 @@ updated_at  | datetime | not null
 ## `videoLikes`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
-userId  | integer | foreign key
-videoId  | integer | foreign key
+userId  | integer | not null, foreign key
+videoId  | integer | not null, foreign key
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * `userId` references `users` table
@@ -75,8 +75,8 @@ updated_at  | datetime | not null
 ## `commentLikes`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
-userId  | integer | foreign key
-commentId  | integer | foreign key
+userId  | integer | not null, foreign key
+commentId  | integer | not null, foreign key
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * `userId` references `users` table
@@ -85,8 +85,8 @@ updated_at  | datetime | not null
 ## `videoHashtags`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
-videoId  | integer | foreign key
-hashtagId  | integer | foreign key
+videoId  | integer | not null, foreign key
+hashtagId  | integer | not null, foreign key
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * `videoId` references `videos` table
