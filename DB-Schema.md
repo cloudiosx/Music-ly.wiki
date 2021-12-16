@@ -1,6 +1,6 @@
 # Database Schema
 
-![DB Schema](https://res.cloudinary.com/dbtsjperv/image/upload/v1639613637/Music.ly/DB%20Schema/Screen_Shot_2021-12-15_at_7.13.32_PM_gms6ep.png)
+![DB Schema](https://res.cloudinary.com/dbtsjperv/image/upload/v1639624611/Music.ly/DB%20Schema/Screen_Shot_2021-12-15_at_10.15.38_PM_unxmiu.png)
 
 ## `Users`
 Column Name  | Data Type | Details
