@@ -43,7 +43,6 @@ id  | integer | not null, primary key
 hashTag  | string | nullable
 created_at  | datetime | not null
 updated_at  | datetime | not null
-* `videoId` references `videos` table
 * Hashtags belongsTo A Video
 
 ## `Comments`
