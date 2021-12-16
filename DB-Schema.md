@@ -1,47 +1,56 @@
 # Database Schema
 
+![DB Schema](https://res.cloudinary.com/dbtsjperv/image/upload/v1639612159/Music.ly/DB%20Schema/Screen_Shot_2021-12-15_at_6.47.59_PM_gazhj0.png)
+
 ## `Users`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
-name  | string | not null
-username  | string | not null, unique
-email  | string | not null, indexed, unique
-hashedPassword  | string | not null
+fullName  | varchar | not null
+userName  | varchar | not null, unique
+emailAddress  | varchar | not null, indexed, unique
+hashedPassword  | varchar | not null
+photoUrl  | varchar | not null
+awsKey  | varchar | not null
+verified  | boolean | not null
 created_at  | datetime | not null
 updated_at  | datetime | not null
-* User hasMany Videos
-* User hasMany Comments
-* User hasMany Follows
-* User hasMany Likes
+* A User hasMany Videos
+* A User hasMany Comments
+* A User hasMany Follows
+* A User hasMany Likes
 
 
 ## `Comments`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
-comment  | integer | not null
+videoId  | integer | not null, foreign key
 userId  | integer | not null, foreign key
-photoId | integer | not null
+comment  | string | not null
+likes  | integer | not null
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * `userId` references `users` table
-* `photoId` references `photos` table
-* Comments belongsTo User
-* Comments belongsTo Photos
+* `videoId` references `videos` table
+* Comments belongsTo A User
+* Comments belongsTo A Video
 
 ## `Likes`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
 userId  | integer | not null, foreign key
-photoId  | integer | not null, foreign key
+videoId  | integer | foreign key
+commentId  | integer | foreign key
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * `userId` references `users` table
-* `photoId` references `photos` table
-* Likes belongsTo User
-* Likes belongsTo Posts
+* `videoId` references `videos` table
+* `commentId` references `comments` table
+* Likes belongsTo a User
+* Likes belongsTo a Video
+* Likes belongsTo a Comment
 
 ## `Videos`
 Column Name  | Data Type | Details
@@ -49,21 +58,24 @@ Column Name  | Data Type | Details
 id  | integer | not null, primary key
 userId  | integer | not null, foreign key
 videoURL  | string | not null
-caption  | string | not null
 awsKey | string | not null
+videoType | string | not null
+topic | string | not null
+music | string | not null
+caption  | string | not null
+hashTags | string | not null
 created_at  | datetime | not null
 updated_at  | datetime | not null
 * `userId` references `users` table
-* Posts belongsTo User
+* Videos belongsTo a User
 
-## `Follows`
+## `Followers`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
-id  | integer | not null, primary key
-userId  | integer | not null, foreign key
-followerId  | integer | not null, foreign key
+personDoingTheFollow  | integer | not null, foreign key
+personReceivingTheFollow  | integer | not null, foreign key
 created_at  | datetime | not null
 updated_at  | datetime | not null
-* `userId` references `users` table
-* `followerId` references `users` table
-* Follow belongsTo User
+* `personDoingTheFollow` references `users` table
+* `personReceivingTheFollow` references `users` table
+* Followers belongsTo User
